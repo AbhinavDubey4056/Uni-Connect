@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    padding: 0;
+    
+}
+
+.header-container {
+    height: 200px;
+    /* width: 200px; */
+    /* border-style: solid;
+    border-color: black;
+    border-width: 2px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    /* background-color: #F1FFFF; */
+    
+    
+    
+}
+
+#img1 {
+    height: 150px;
+    width: 200px;
+    background-image: url(Gemini_Generated_Image_gbzb1kgbzb1kgbzb-removebg-preview.png);
+    background-size: cover;
+     /* border-color: black;
+    border-style: solid; */
+     margin-top: 20px;
+}
+
+
+ #img2 {
+    height: 200px;
+    width: 200px;
+    background-image: url(WhatsApp_Image_2025-09-28_at_1.41.08_PM-removebg-preview.png);
+    background-size: cover;
+     /* border-color: black;
+    border-style: solid;  */
+     /* margin-top: 40px; */
+ }
+
+
+ #img3 {
+    height: 200px;
+    width: 200px;
+    background-image: url(1657875962-chitkara-university-rajpura-logo.png);
+    background-size: cover;
+     /* border-color: black;
+    border-style: solid;  */
+     /* margin-top: 40px; */
+ }
+
+
+
+
+.logo-group {
+    height: 300px;
+    width: 300px;
+  display: flex;
+  justify-content: space-between; /* This spaces the logos apart */
+  justify-content: center;
+  gap: 80px;
+  
+}
+
+
+.header-text {
+ 
+  font-size: 30px;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  
+}
+
+
+#notice {
+    height: 500px;
+    width: 500px;
+    margin: auto;
+    border-style: double;
+    border-color: black;
+    margin-top: 50px;
+    
+    
+
+}
+
+h3 {
+    margin-left: 165px;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+/* Container for the bulletin board */
+.bulletin-container {
+  height: 300px; /* Set a fixed height */
+  overflow: hidden; /* This is crucial! It hides the content that moves off the top */
+  position: relative;
+  
+  
+}
+
+/* Style the list itself */
+.bulletin-container ul {
+  list-style: none; /* Remove default bullet points */
+  padding: 0;
+  margin: 0;
+  ;
+  /* animation: scroll-up 10s linear infinite;  */
+}
+
+/* Style the individual list items */
+.bulletin-container li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+  
+  /* You can add your custom bullet point here using ::before pseudo-element */
+}
+
+/* Define the animation */
+@keyframes scroll-up {
+  0% {
+    transform: translateY(0); /* Start at the top */
+  }
+  100% {
+    /* Move the list upwards by its full height to create a continuous loop */
+    transform: translateY(-100%); 
+  }
+}
+
+
+hr {
+    color: black;
+}
+
+
+#last {
+    display: flex;
+    justify-content: end;
+}
+
+#scanner {
+    height: 185px;
+    width: 150px;
+    background-image: url(frame.svg);
+    margin-right: 20px;
+
+}
